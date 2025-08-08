@@ -1,0 +1,39 @@
+/* <body> 태그에 적용될 스타일입니다. */
+body {
+  /* body 요소의 높이와 너비를 고정값으로 설정합니다. */
+  /* 이렇게 하면 웹페이지 전체가 아닌, 지정된 크기의 영역만 사용하게 됩니다. */
+  height: 400px;
+  width: 300px;
+}
+
+/* class="card"를 가진 요소에 적용될 스타일입니다. */
+.card {
+  /* 부모 요소(body) 너비의 80%를 차지합니다. (300px * 0.8 = 240px) */
+  width: 80%;
+  /* 부모 요소(body) 높이의 80%를 차지합니다. (400px * 0.8 = 320px) */
+  height: 80%;
+  /* 배경색을 연한 분홍색으로 설정합니다. */
+  background-color: rgb(248, 197, 205);
+  /* 1픽셀 두께의 검은색 실선 테두리를 추가합니다. */
+  border: 1px solid black;
+}
+
+/* class="photo"를 가진 요소에 적용될 스타일입니다. */
+.photo {
+  /* 부모 요소(.card) 높이의 60%를 차지합니다. */
+  height: 60%;
+  /* 배경 이미지를 지정된 URL에서 불러옵니다. */
+  background-image: url("https://storage.googleapis.com/codingvalley/src/CSS_14_bg.webp");
+  /* 이미지의 비율을 유지하면서 요소 안에 완전히 보이도록 크기를 조절합니다. */
+  background-size: contain;
+  /* 이미지가 반복되지 않도록 설정합니다. */
+  background-repeat: no-repeat;
+}
+
+/* class="letter"를 가진 요소에 적용될 스타일입니다. */
+.letter {
+  /* 부모 요소(.card) 높이의 40%를 차지합니다. */
+  height: 40%;
+  /* 텍스트를 수평으로 가운데 정렬합니다. */
+  text-align: center;
+}

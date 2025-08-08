@@ -1,0 +1,99 @@
+/* <body> 태그 전체에 적용될 기본 스타일입니다. */
+body {
+  /* 페이지의 너비를 브라우저 창의 70%로 설정합니다. */
+  width: 70%;
+  /* 높이는 콘텐츠에 따라 자동으로 조절됩니다. */
+  height: auto;
+  /* Flexbox 레이아웃을 사용하여 자식 요소들을 정렬합니다. */
+  display: flex;
+  /* 자식 요소들을 세로(위에서 아래로)로 배치합니다. */
+  flex-direction: column;
+  /* 자식 요소들을 가로 방향(교차 축)에서 가운데로 정렬합니다. */
+  align-items: center;
+  /* body 요소 자체를 브라우저 중앙에 위치시킵니다. (위아래 마진 0, 좌우 마진 auto) */
+  margin: 0 auto;
+  /* 페이지의 기본 글꼴을 설정합니다. Arial을 사용할 수 없으면 기본 sans-serif 글꼴을 사용합니다. */
+  font-family: Arial, sans-serif;
+  /* 페이지 전체의 배경색을 연한 회색으로 지정합니다. */
+  background-color: #f2f2f2;
+}
+
+/* <h1> 태그에 적용될 스타일입니다. */
+h1 {
+  /* 부모 요소(body) 너비의 100%를 차지합니다. */
+  width: 100%;
+  /* 텍스트를 수평으로 가운데 정렬합니다. */
+  text-align: center;
+  /* 배경색을 하늘색 계열로 지정합니다. */
+  background-color: #48baef;
+}
+
+/* <article> 태그(각 뉴스 기사)에 적용될 스타일입니다. */
+article {
+  /* 부모 요소(body) 너비의 80%를 차지합니다. */
+  width: 80%;
+  /* 각 기사 아래에 50px의 여백을 줍니다. */
+  margin-bottom: 50px;
+  /* 기사 전체를 80% 불투명도(20% 투명)로 만듭니다. 텍스트 가독성에 영향을 줄 수 있습니다. */
+  opacity: 0.8;
+}
+
+/* <section> 태그(이미지, 콘텐츠 영역)에 공통으로 적용될 스타일입니다. */
+section {
+  /* 모서리를 8px만큼 둥글게 만듭니다. */
+  border-radius: 8px;
+  /* 그림자 효과를 추가하여 입체감을 줍니다. */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  /* 섹션 주위에 10px의 바깥 여백을 줍니다. */
+  margin: 10px;
+  /* 섹션 안쪽에 20px의 안쪽 여백을 줍니다. */
+  padding: 20px;
+}
+
+/* class="content"를 가진 섹션에 적용될 스타일입니다. */
+.content {
+  /* 배경색을 앤틱 화이트(연한 베이지색)로 지정합니다. */
+  background-color: rgb(250, 235, 215);
+}
+
+/* class="card-image"를 가진 섹션에 적용될 스타일입니다. */
+.card-image {
+  /* 이미지 영역의 높이를 200px로 고정합니다. */
+  height: 200px;
+  /* 배경 이미지가 영역을 가득 채우도록 비율에 맞게 조절합니다. (이미지가 잘릴 수 있음) */
+  background-size: cover;
+  /* 배경 이미지를 영역의 중앙에 위치시킵니다. */
+  background-position: center;
+}
+
+/* class="first"를 가진 요소에 적용될 스타일입니다. (첫 번째 기사 이미지) */
+.first {
+  /* 배경 이미지로 강아지 사진을 지정합니다. */
+  background-image: url("https://storage.googleapis.com/codingvalley/src/CSS_p2_dog.webp");
+}
+
+/* class="second"를 가진 요소에 적용될 스타일입니다. (두 번째 기사 이미지) */
+.second {
+  /* 배경 이미지로 고양이 사진을 지정합니다. */
+  background-image: url("https://storage.googleapis.com/codingvalley/src/CSS_p2_cat.webp");
+}
+
+/* .content 섹션 안의 <h2> 태그에 적용될 스타일입니다. */
+.content h2 {
+  /* 제목 위쪽에 10px의 여백을 줍니다. */
+  margin-top: 10px;
+  /* 글자 크기를 10px로 설정합니다. (본문보다 작아서 개선이 필요합니다.) */
+  font-size: 10px;
+}
+
+/* .content 섹션 안의 <p> 태그에 적용될 스타일입니다. */
+.content p {
+  /* 문단 위쪽에 10px의 여백을 줍니다. */
+  margin-top: 10px;
+  /* 글자 크기를 14px로 설정합니다. */
+  font-size: 14px;
+  /* 글자를 굵게 만듭니다. */
+  font-weight: bold;
+  /* 글자색을 진한 회색으로 지정합니다. */
+  color: #555;
+}
